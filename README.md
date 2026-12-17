@@ -56,7 +56,7 @@ How to Use
 Sample Output
 
 ================================
-       JAVA QUIZ APPLICATION
+ JAVA QUIZ APPLICATION
 ================================
 
 Question 1: Which keyword is used to create a class in Java?
@@ -69,7 +69,7 @@ Enter your answer (A/B/C/D): B
 Correct answer!
 
 ================================
-           QUIZ RESULT
+       QUIZ RESULT
 ================================
 Total Questions : 5
 Correct Answers: 1
